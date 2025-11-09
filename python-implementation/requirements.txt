@@ -1,0 +1,7 @@
+# Task Scheduler Dependencies
+# By Muhammad Izaz Haider
+
+# Core dependencies
+croniter>=2.0.0    # Cron expression parsing and validation
+pytest>=7.4.0      # Testing framework
+pytest-cov>=4.1.0  # Test coverage reporting
